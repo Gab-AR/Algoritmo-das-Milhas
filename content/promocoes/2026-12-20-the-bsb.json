@@ -1,0 +1,18 @@
+{
+  "classe": "Econômica",
+  "esgotada": false,
+  "tipo": "idavolta",
+  "modoDatas": "periodo",
+  "verificadaEm": "2026-12-20T13:05",
+  "validaAte": "2026-12-22",
+  "origem": "THE",
+  "destino": "BSB",
+  "companhia": "Latam",
+  "itemPessoal": true,
+  "mao": true,
+  "maoKg": 10,
+  "despachadas": 0,
+  "periodoInicio": "2027-02-01",
+  "periodoFim": "2027-06-30",
+  "preco": 680
+}
